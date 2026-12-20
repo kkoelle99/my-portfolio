@@ -1,0 +1,212 @@
+/* Capstone Overview */
+
+.capstone-badges {
+  margin-bottom: var(--space-lg);
+}
+
+.capstone-page .page-heading .button-group {
+  margin-top: var(--space-xl);
+}
+
+.capstone-progress {
+  scroll-margin-top: calc(
+    var(--header-height) + var(--space-md)
+  );
+}
+
+/* Statistics */
+
+.capstone-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-lg);
+  margin-bottom: var(--space-lg);
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.stat-value {
+  display: block;
+  color: var(--color-primary);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: var(--space-sm);
+}
+
+.stat-label {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+}
+
+/* Progress */
+
+.capstone-progress-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-lg);
+}
+
+.progress-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.progress-heading h3 {
+  margin: 0;
+  font-size: var(--font-size-lg);
+}
+
+.progress-heading span {
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.progress-bar {
+  display: block;
+  width: 100%;
+  height: 12px;
+  margin-block: var(--space-lg);
+  overflow: hidden;
+  appearance: none;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--color-surface-elevated);
+}
+
+.progress-bar::-webkit-progress-bar {
+  background: var(--color-surface-elevated);
+  border-radius: var(--radius-full);
+}
+
+.progress-bar::-webkit-progress-value {
+  background: var(--color-primary);
+  border-radius: var(--radius-full);
+}
+
+.progress-bar::-moz-progress-bar {
+  background: var(--color-primary);
+  border-radius: var(--radius-full);
+}
+
+.capstone-progress-grid p:last-child {
+  margin-bottom: 0;
+}
+
+/* Academic Information */
+
+.academic-date {
+  margin-top: var(--space-md);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+/* Milestones */
+
+.milestone-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-lg);
+}
+
+.milestone-card h3 {
+  margin-top: var(--space-lg);
+  font-size: var(--font-size-xl);
+}
+
+.achievement-list {
+  margin: var(--space-lg) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.achievement-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+  color: var(--color-text-secondary);
+}
+
+.achievement-list svg {
+  flex-shrink: 0;
+  margin-top: 4px;
+  color: var(--color-primary);
+}
+
+/* Roadmap */
+
+.roadmap-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-md);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.roadmap-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.roadmap-number {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background: var(--color-surface-elevated);
+  color: var(--color-primary);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+}
+
+.roadmap-content h3 {
+  margin-bottom: var(--space-sm);
+  font-size: var(--font-size-lg);
+}
+
+/* Responsive Layout */
+
+@media (max-width: 1000px) {
+  .capstone-stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .milestone-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .capstone-progress-grid,
+  .roadmap-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .capstone-stat-grid {
+    gap: var(--space-sm);
+  }
+
+  .stat-card {
+    padding: var(--space-md);
+  }
+
+  .stat-label {
+    font-size: var(--font-size-xs);
+  }
+}
